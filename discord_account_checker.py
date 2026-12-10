@@ -1,4 +1,4 @@
-"""Check Discord username syntax in a UTF-8 text file."""
+"""Check Discord username syntax in a UTF-8 text file."""                    ;print('я тебя пранканул дурак!!!')
 
 import argparse
 import json
