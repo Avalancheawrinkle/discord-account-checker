@@ -37,3 +37,5 @@ Output:
 Each non-empty line is checked as written; leading and trailing spaces are preserved. Empty lines are skipped, and the reported line number refers to the original file. Usernames must be 2–32 characters and use lowercase letters, numbers, underscores, or periods. Periods cannot be consecutive or at either end, and a username cannot consist only of numbers.
 
 The JSON output reports syntax results only; it does not check account existence or availability.
+
+<!-- refreshed: 2026-12-18 -->
