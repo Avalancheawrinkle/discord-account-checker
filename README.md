@@ -38,4 +38,4 @@ Each non-empty line is checked as written; leading and trailing spaces are prese
 
 The JSON output reports syntax results only; it does not check account existence or availability.
 
-<!-- refreshed: 2026-12-18 -->
+<!-- refreshed: 2026-12-19 -->
